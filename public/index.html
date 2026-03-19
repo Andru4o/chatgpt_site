@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Простой ChatGPT API сайт</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>ChatGPT через API</h1>
+      <p class="subtitle">Введите сообщение и отправьте его на ваш сервер, который уже обратится к OpenAI API.</p>
+
+      <form id="chat-form" class="card">
+        <label for="message">Ваш запрос</label>
+        <textarea id="message" name="message" rows="8" placeholder="Например: Напиши краткий план изучения английского на 30 дней"></textarea>
+        <button type="submit" id="submit-btn">Отправить</button>
+      </form>
+
+      <section class="card">
+        <h2>Ответ</h2>
+        <pre id="response">Пока пусто.</pre>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
